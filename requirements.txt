@@ -19,7 +19,7 @@ sentencepiece>=0.1.99
 tensorrt==9.3.0.post12.dev1
 # https://github.com/pytorch/pytorch/blob/v2.2.1/version.txt still uses 2.2.0a0.
 # https://docs.nvidia.com/deeplearning/frameworks/pytorch-release-notes/rel-24-02.html#rel-24-02 uses 2.3.0a0.
-torch>=2.2.0a,<=2.3.0a
+torch<=2.13.0,>=2.13.0
 nvidia-ammo~=0.7.0
 transformers==4.38.2
 wheel
